@@ -20,8 +20,9 @@ h1 {
   font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: #e8d5a0;
-  margin-bottom: 0.25rem;
+  color: #f4efe4;
+  font-size: clamp(2.2rem, 7vw, 4.5rem);
+  margin: 0;
 }
 
 h1 sup {
@@ -30,20 +31,24 @@ h1 sup {
   color: var(--pico-muted-color);
 }
 
-/* The splash sits in a narrow column in the middle of the screen. */
-main {
-  min-height: 100vh;
-  max-width: 36rem;
-  margin: 0 auto;
+/* The top half is the app's first-screen picture, with the name over its foot, as in the app. */
+body > header {
+  max-width: none;
+  height: 48vh;
+  min-height: 14rem;
+  padding: 0 1rem 1.5rem;
+  background: url("dusk.svg") center bottom / cover no-repeat;
   display: flex;
-  flex-direction: column;
+  align-items: flex-end;
   justify-content: center;
-  text-align: center;
 }
 
-.emblem {
-  width: 6rem;
-  margin: 0 auto 1.5rem;
+/* The words sit in a narrow column below it. */
+main {
+  max-width: 36rem;
+  margin: 0 auto;
+  padding-top: 1.5rem;
+  text-align: center;
 }
 
 .tagline {
@@ -54,4 +59,10 @@ main {
 
 .soon {
   color: var(--pico-muted-color);
+}
+
+/* The page stays dark even before Pico loads. */
+html {
+  background: #0e0c12;
+  color: #ddd5c0;
 }
