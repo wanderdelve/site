@@ -1,0 +1,57 @@
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap");
+
+/* Pico's classless styles themed dark and gold, with Cinzel headings. */
+:root,
+[data-theme="dark"] {
+  --pico-background-color: #0e0c12;
+  --pico-color: #ddd5c0;
+  --pico-muted-color: #8a7f6e;
+  --pico-muted-border-color: #2e2840;
+  --pico-primary: #c49a2a;
+  --pico-primary-hover: #e0b93a;
+  --pico-primary-underline: rgba(196, 154, 42, 0.5);
+  --pico-font-family: "Crimson Text", Georgia, serif;
+  --pico-font-size: 1.1rem;
+  --pico-line-height: 1.6;
+}
+
+h1 {
+  font-family: "Cinzel", "Times New Roman", serif;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #e8d5a0;
+  margin-bottom: 0.25rem;
+}
+
+h1 sup {
+  font-size: 0.4em;
+  letter-spacing: 0;
+  color: var(--pico-muted-color);
+}
+
+/* The splash sits in a narrow column in the middle of the screen. */
+main {
+  min-height: 100vh;
+  max-width: 36rem;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+.emblem {
+  width: 6rem;
+  margin: 0 auto 1.5rem;
+}
+
+.tagline {
+  font-style: italic;
+  color: #c49a2a;
+  font-size: 1.3rem;
+}
+
+.soon {
+  color: var(--pico-muted-color);
+}
